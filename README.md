@@ -69,4 +69,4 @@ So the evidence does not support one big synchronised campaign. It does support 
 
 ---
 
-**AI assistance.** This work was done with the help of Claude (Anthropic). Claude wrote the Python scripts, suggested the methods and statistical tests, labelled the validation samples and drafted this report. I ran the scripts, reviewed the results and decided what to submit.
+**AI assistance.** This work was done with the help of Claude (Anthropic). Claude partly wrote the Python scripts, suggested the methods, helped with report and statistical tests. I ran the scripts, reviewed the results, made the report and decided finally what to submit.
