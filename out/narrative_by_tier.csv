@@ -1,0 +1,7 @@
+tier,n_PROTEST,n_WAR,n_SOLIDARITY,n_SOLICIT,n_OTHER,pct_PROTEST,pct_WAR,pct_SOLIDARITY,pct_SOLICIT,pct_OTHER
+Strong,74,93,2,0,20,39,49,1,0,11
+Moderate,133,26,1,3,14,75,15,1,2,8
+Weak,131,30,27,3,10,65,15,13,1,5
+Not flagged (template reuse only),155,5,37,1,22,70,2,17,0,10
+Not flagged,21,178,49,3,74,6,55,15,1,23
+Insufficient data (<5 posts),6,11,1,0,2,30,55,5,0,10
